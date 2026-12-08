@@ -1,0 +1,4 @@
+/rabbit-hole /rabbithole/ 301
+/rabbit-hole/ /rabbithole/ 301
+/rabbit-hole/* /rabbithole/:splat 301
+/rabbithole /rabbithole/ 301

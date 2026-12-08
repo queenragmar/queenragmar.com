@@ -1,0 +1,21 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Cloudflare / Wrangler local state and secrets
+.wrangler/
+node_modules/
+.dev.vars
+.env
+.env.*
+
+# Never publish paid or members-only products
+*.pdf
+*.epub
